@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Ririn, Always ♡</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <canvas id="hearts-canvas"></canvas>
+
+  <!-- ============================================================
+       MOBILE MENU — edit link labels here if needed
+  ============================================================ -->
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="close-menu" id="close-menu">✕</button>
+    <a href="#home"     onclick="closeMobileMenu()">Home</a>
+    <a href="#gallery"  onclick="closeMobileMenu()">Memories</a>
+    <a href="#timeline" onclick="closeMobileMenu()">Our Story</a>
+    <a href="#message"  onclick="closeMobileMenu()">Letter</a>
+  </div>
+
+  <!-- ============================================================
+       NAV BAR
+  ============================================================ -->
+  <nav>
+    <!-- ✏️ EDIT: nav logo text -->
+    <div class="nav-logo">for Ririn, always ♡</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#gallery">Memories</a></li>
+      <li><a href="#timeline">Our Story</a></li>
+      <li><a href="#message">Letter</a></li>
+    </ul>
+    <div class="nav-right">
+      <button id="music-btn" title="Toggle music">♪</button>
+      <button class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       SECTION 1 — HERO (Home)
+  ============================================================ -->
+  <section id="home">
+
+    <!-- ✏️ EDIT: hero photo — change filename to swap image -->
+    <div class="hero-photo">
+      <img src="images/couple2.jpg" alt="Us together" />
+    </div>
+
+    <!-- ✏️ EDIT: small text above title -->
+    <div class="hero-eyebrow">A little something made just for you</div>
+
+    <!-- ✏️ EDIT: big title -->
+    <h1 class="hero-title">I love you,<br /><em>endlessly.</em></h1>
+
+    <!-- ✏️ EDIT: subtitle below title -->
+    <p class="hero-subtitle">
+        I do this website for you, Ririn.
+    </p>
+
+    <!-- ✏️ EDIT: start date -->
+    <div class="hero-date">
+      ♡ &nbsp; Together since
+      <strong>April 11, 2026</strong>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span class="scroll-label">Scroll</span>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       SECTION 2 — GALLERY (Memories)
+       Layout guide:
+         class="photo-card"        → normal square card
+         class="photo-card tall"   → taller card (portrait)
+         class="photo-card wide"   → spans 2 columns
+  ============================================================ -->
+  <section id="gallery">
+    <div class="section-header">
+      <!-- ✏️ EDIT: section label + title -->
+      <div class="section-label">Our moments</div>
+      <h2 class="section-title">Little Memories</h2>
+    </div>
+
+    <div class="gallery-grid">
+
+      <!-- CARD 1 -->
+      <div class="photo-card tall">
+        <img src="images/girl2.jpg" alt="Ririn" />
+        <div class="photo-caption">
+          <!-- ✏️ EDIT title & caption below -->
+          <h3>My Favourite View</h3>
+          <p>ไม่รู้อะก็มุมนี้มันสวยดี. 🌸</p>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="photo-card">
+        <img src="images/girl1.jpg" alt="Ririn" />
+        <div class="photo-caption">
+          <h3>Café Days</h3>
+          <p>มุมนี้ก็น่ารักนะ . 🌸</p>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="photo-card">
+        <img src="images/girl3.jpg" style="object-position: center 25%;" alt="Ririn" />
+        <div class="photo-caption">
+          <h3>Film Grain</h3>
+          <p>ไม่รู้อะก็มุมนี้มันสวยดี. 🌸</p>
+        </div>
+      </div>
+
+      <!-- CARD 4 — wide, spans 2 columns -->
+      <div class="photo-card wide">
+        <img src="images/couple1.jpg" style="object-position: center 65%;" alt="Us" />
+        <div class="photo-caption">
+          <h3>Together at University ♡</h3>
+          <p>Mirror selfies in the lobby — รูปนี้เค้าแกล้งเธอนะ ไม่รู้เธอจะรู้ตัวรึป่าวไม่แน่ใจเลย ตอนแรกจะอุ้มถ่ายอยู่แล้ว แย่จังเนอะ+.</p>
+        </div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="photo-card">
+        <img src="images/girl5.jpg" style="object-position: center 25%;" alt="Ririn sunset" />
+        <div class="photo-caption">
+          <h3>Golden Hour</h3>
+          <p>You and the sunset — ตอนนั้นไม่คิดว่าจะได้ถ่ายรูปสวยๆ แบบนี้เลย แต่โชคดีนะที่วิวมันสวย.</p>
+        </div>
+      </div>
+
+      <!-- CARD 6 — tall -->
+      <div class="photo-card tall">
+        <img src="images/girl8.jpg" alt="Ririn evening" />
+        <div class="photo-caption">
+          <h3>Evening Glow</h3>
+          <p>Standing under the moon, ใครจะไปคิดว่าเค้าจะมีโอกาศได้ถ่ายรูปเธอ ทั้งชีวิตไม่เคยถ่ายรูปแบบนี้เลย เธอคือคนแรก.</p>
+        </div>
+      </div>
+
+      <!-- CARD 7 -->
+      <div class="photo-card">
+        <img src="images/girl4.jpg" style="object-position: center 25%;" alt="Ririn" />
+        <div class="photo-caption">
+          <h3>Soft Light</h3>
+          <p>รูปนี้ก็เหมือนกันใครจะคิดว่าจะได้ถ่ายรูปสวยๆ แบบนี้เลย แต่โชคดีนะที่แสงมันดีมาก.</p>
+        </div>
+      </div>
+
+      <!-- CARD 8 -->
+      <div class="photo-card">
+        <img src="images/girl6.jpg" alt="Ririn campus" />
+        <div class="photo-caption">
+          <h3>Campus Grounds</h3>
+          <p>เหมือนนางแบบเลย สมแล้วที่เป็นดาวคณะ.</p>
+        </div>
+      </div>
+
+      <!-- CARD 9 -->
+      <div class="photo-card">
+        <img src="images/girl7.jpg"style="object-position: center 25%;" alt="Ririn" />
+        <div class="photo-caption">
+          <h3>Peace Sign ✌️</h3>
+          <p>Eyes closed, smiling — แม่งน่ารักชิบหาย!.</p>
+        </div>
+      </div>
+
+      <!-- CARD 10 — wide -->
+      <div class="photo-card wide">
+        <img src="images/food.jpg" style="object-position: center 25%;"  alt="KFC date" />
+        <div class="photo-caption">
+          <h3>Our KFC Date 🍗</h3>
+          <p>Cheese sauce + you = perfect evening. คิดว่าน่าจะเป็นมื่อแรกที่เค้ากินกับเธอแบบนี้นะ ถึงเค้ารู้สึกว่าเธอเกรงใจเค้าก็เถอะ ถ้าเธอหิว เค้าไม่มีวันให้เธอหิวหรอกจำไว้.</p>
+        </div>
+      </div>
+
+    
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 3 — TIMELINE (Our Story)
+  ============================================================ -->
+  <section id="timeline">
+    <div class="section-header">
+      <!-- ✏️ EDIT: label + title -->
+      <div class="section-label">How we got here</div>
+      <h2 class="section-title">Our Story</h2>
+    </div>
+
+    <div class="timeline-track">
+
+      <!-- ✏️ EDIT each timeline event below -->
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Before everything</div>
+        <div class="timeline-event">We Met</div>
+        <p class="timeline-desc">
+          เราสองคนเจอกันครั้งแรก ตอนไหนไม่รู้แหละ แต่เค้าคุยกับเธอครั้งแรก คือที่โรงอาหาร เค้าจำวันไม่ได้หรอกเอาตรงๆ.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">The beginning</div>
+        <div class="timeline-event">Getting Closer</div>
+        <p class="timeline-desc">
+          วันที่ 11 เราคบกันครั้งแรก เธอคงคิดถึงเค้ามากแหละ อยุดยาวไปสยิวเลยไหม 555 + .
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <!-- ✏️ EDIT date label -->
+        <div class="timeline-date">April 25, 2026</div>
+        <div class="timeline-event">We Made It Official ♡</div>
+        <p class="timeline-desc">
+          เราเปิดตัวกันวันนี้ รึป่าวนะแต่ก็ไม่ได้แรงขนาดนั้น เราถ่ายรูปอะไรจำได้ไหม ไว้ตอบเค้าหลังจากเห็นเว็บนี้ละกัน.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">1st Mensiversary</div>
+        <div class="timeline-event">Happy 1st Month, Ririn 🎉</div>
+        <p class="timeline-desc">
+          ใครจะไปคิดว่าวันครบรอบเรา จะเป็นวันที่เธอไม่อยู่กับเค้าหละ ไปจีนครั้งนี้คงจะเจ็บใจเนอะ คงคิดว่าทำไมถึงให้เวลาเค้ามากกว่านี้ไม่ได้ แต่เค้าไม่คิดงั้นนะอิๆ ถึงจะคิดว่าควรอยู่กับเธอนานกว่านี้ก็เหอะ.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Today &amp; always</div>
+        <div class="timeline-event">Still here, still yours ♡</div>
+        <p class="timeline-desc">
+          เค้ารอเธอได้ตลอดนั้นแหละ.
+          จำไว้ว่าเค้ารู้ว่าเธอคิดอะไร ฉะนั้นอย่าปิดบังอะไรเค้าเลย ถึงเค้าจะเป็นคนที่คาดเดาไม่ได้ อ่านไม่ออกขนาดไหน เค้าเป็นหวงเธอตลอด ห่วงที่เธออยู่คนเดียว นี้แหละสำคัญสำหรับเค้า.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 4 — LOVE LETTER
+  ============================================================ -->
+  <section id="message">
+    <div class="section-header">
+      <!-- ✏️ EDIT: label + title -->
+      <div class="section-label">From me to you</div>
+      <h2 class="section-title">A Love Letter</h2>
+    </div>
+
+    <div class="message-card">
+      <div class="message-quote">"</div>
+
+      <!-- ✏️ EDIT: the letter text below.
+           Use <br><br> for paragraph breaks.
+           Wrap important words in <strong>word</strong> to make them pink & bold. -->
+      <p class="message-body">
+        To My Darling Ririn ♡<br /><br />
+
+        The first one, I want to say with you —
+        <strong>I love you.</strong>
+        Thank you for everything that you do for me.
+        Honestly, I don’t need anything else. I just want someone who makes me feel comfortable and happy when I’m with them — and that person is you.<br /><br />
+
+        I honestly don’t even know what else to write anymore. To be honest, I’ve never written this much before either. But I want you to know that I typed all of this myself, not using AI. Every word came from my forgetful little brain and my heart.<br /><br />
+
+        Even if I’m not your first person, I hope I can be your last.<br /><br /><strong>เค้ารักเธอนะ.</strong><br /><br />
+
+        Thank you for being patient with me 🧡
+        Let’s stay together for a long, long time. <br /><br />
+
+        <strong>Happy 1st Month Mensiversary.</strong><br />
+        I will always stay by your side ♡
+      </p>
+
+        
+
+      <div class="message-sig">
+        <span class="sig-line"></span>
+        &nbsp; With all of my heart — your boyfriend &nbsp;
+        <span class="sig-line"></span>
+      </div>
+    </div>
+
+    <!-- Her letter screenshot -->
+    <div class="letter-img">
+      <img src="images/letter.png" alt="Letter from Ririn" />
+    </div>
+    <p class="letter-caption">From Ririn — the letter that made my heart melt 🌸</p>
+
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+    <!-- ✏️ EDIT: footer text -->
+    Made with <span>♡</span> for Ririn — and only Ririn.
+    อดเย็ดเธอเลยแม่ง
+  </footer>
+
+  <!-- ============================================================
+       MUSIC (optional)
+       To add music: put an mp3 file in the folder,
+       then change the src below e.g. src="song.mp3"
+  ============================================================ -->
+  <audio id="bg-music" loop>
+    <!-- <source src="song.mp3" type="audio/mpeg" /> -->
+  </audio>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
